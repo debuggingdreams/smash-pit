@@ -1,0 +1,6 @@
+{
+  "name": "Smash Pit",
+  "description": "Etobicoke's premier smash burger joint - 100% Halal certified smash burgers, twice-dredged fried chicken, and loaded jerk poutines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
